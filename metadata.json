@@ -1,0 +1,9 @@
+
+{
+  "name": "AiNabi CRM",
+  "description": "A high-performance, AI-driven CRM system designed for modern sales teams, featuring lead management, analytics, and intelligent customer insights powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
